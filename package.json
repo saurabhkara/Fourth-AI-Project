@@ -1,0 +1,20 @@
+{
+  "name": "fourth-project",
+  "version": "1.0.0",
+  "description": "Understanding about stream SSE",
+  "homepage": "https://github.com/saurabhkara/Fourth-AI-Project#readme",
+  "bugs": {
+    "url": "https://github.com/saurabhkara/Fourth-AI-Project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saurabhkara/Fourth-AI-Project.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
