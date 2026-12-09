@@ -617,3 +617,6 @@ This helped me understand how AI chatbot applications provide a real-time stream
 
 
 
+<video controls src="Screen Recording 2026-12-09 at 8.03.07 AM.mov" title="Title"></video>
+
+
